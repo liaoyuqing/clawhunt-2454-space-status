@@ -1,0 +1,4 @@
+..........BENCH {"site": "500 units / 3080 workstations", "calls": 50, "limit_ms": 300.0, "min_ms": 151.826, "median_ms": 198.435, "p95_ms": 301.095, "max_ms": 320.517, "totals": {"leased": 2207, "leased_current": 1890, "vacant": 534, "reserved": 314, "unavailable": 25, "upcoming": 317, "expiring_30d": 819}, "rates": {"occupancy": {"numerator": 1890, "denominator": 3055, "percent": "61.9"}, "contracted": {"numerator": 2207, "denominator": 3055, "percent": "72.2"}}, "by_floor": 5, "by_product_type": 5, "core_median_ms": 21.438, "core_max_ms": 142.769, "calls_under_limit": 44, "share_under_limit": 0.88, "note": "calls run against a shared remote PostgreSQL 16 instance; a round trip alone costs ~35 ms"}
+.......................service e2e best 232.83 ms, median 238.868 ms, worst 262.511 ms (budget 300.0 ms) - met=True
+..
+35 passed in 49.94s

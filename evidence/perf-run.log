@@ -1,0 +1,3 @@
+service e2e best 222.892 ms, median 224.967 ms, worst 256.893 ms (budget 300.0 ms) - met=True
+....
+4 passed in 21.16s

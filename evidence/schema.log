@@ -1,0 +1,7 @@
+﻿statements: 12 (executed twice, no error)
+schema: s2454a
+tables: ['lease', 'reservation', 'space', 'space_unit']
+columns: [('lease', 13), ('reservation', 10), ('space', 13), ('space_unit', 14)]
+indexes: ['ix_lease_site_space_status', 'ix_lease_site_status_start', 'ix_reservation_site_space_status', 'ix_reservation_site_status_expires', 'ix_space_site_rentable', 'ix_space_site_unit', 'ix_space_unit_site_kind', 'pk_lease', 'pk_reservation', 'pk_space', 'pk_space_unit']
+server_version: 16.16
+READY schema=s2454a tables=4

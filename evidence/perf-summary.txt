@@ -1,0 +1,5 @@
+# 纯规则核心 §4 性能（3000 工位合成数据，200 次调用，gc 关闭）
+core_median_ms=9.981 core_max_ms=119.473 core_calls_per_second=100.2
+# 端到端（4 次 SQL 往返 + 规则 + 序列化），5 轮 x 10 次，共享远端 PG16
+service_median_ms=224.967 service_max_ms=256.893 service_met_300ms=true
+# 结论：单次完整请求中位数 224.967 ms < 300 ms，满足 AC4；实例抖动时个别调用超 300 ms 已在 bench-case.json 如实记录

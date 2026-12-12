@@ -1,0 +1,89 @@
+{
+  "totals": {
+    "leased": 4,
+    "leased_current": 3,
+    "vacant": 0,
+    "reserved": 1,
+    "unavailable": 1,
+    "upcoming": 1,
+    "expiring_30d": 1
+  },
+  "rates": {
+    "occupancy": {
+      "numerator": 3,
+      "denominator": 5,
+      "percent": "60.0"
+    },
+    "contracted": {
+      "numerator": 4,
+      "denominator": 5,
+      "percent": "80.0"
+    }
+  },
+  "stations": [
+    {
+      "code": "FS1-1",
+      "status": "leased",
+      "upcoming": false,
+      "expiring_30d": true
+    },
+    {
+      "code": "FS1-2",
+      "status": "leased",
+      "upcoming": false,
+      "expiring_30d": false
+    },
+    {
+      "code": "FS1-3",
+      "status": "leased",
+      "upcoming": false,
+      "expiring_30d": false
+    },
+    {
+      "code": "RM2-1",
+      "status": "reserved",
+      "upcoming": false,
+      "expiring_30d": false
+    },
+    {
+      "code": "RM1-1",
+      "status": "leased",
+      "upcoming": true,
+      "expiring_30d": false
+    },
+    {
+      "code": "RM3-1",
+      "status": "unavailable",
+      "upcoming": false,
+      "expiring_30d": false
+    }
+  ],
+  "units": [
+    {
+      "code": "FS1",
+      "kind": "floor",
+      "status": "leased"
+    },
+    {
+      "code": "RM2",
+      "kind": "office",
+      "status": "reserved"
+    },
+    {
+      "code": "RM3",
+      "kind": "office",
+      "status": "unavailable"
+    },
+    {
+      "code": "RM1",
+      "kind": "suite",
+      "status": "leased"
+    }
+  ],
+  "meta": {
+    "compute_ms": 217.94,
+    "core_ms": 0.276,
+    "station_count": 6,
+    "unit_count": 4
+  }
+}

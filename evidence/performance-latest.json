@@ -1,0 +1,49 @@
+{
+  "core_calls": 200,
+  "core_budget_ms": 100.0,
+  "core_calls_per_second": 100.2,
+  "core_min_ms": 6.437,
+  "core_median_ms": 9.981,
+  "core_p99_ms": 112.714,
+  "core_max_ms": 119.473,
+  "units": 500,
+  "stations": 3080,
+  "leases": 3080,
+  "reservations": 672,
+  "totals": {
+    "leased": 2772,
+    "leased_current": 2464,
+    "vacant": 0,
+    "reserved": 307,
+    "unavailable": 1,
+    "upcoming": 308,
+    "expiring_30d": 308
+  },
+  "db_consistency": {
+    "stations": 3080,
+    "totals": {
+      "leased": 2207,
+      "leased_current": 1890,
+      "vacant": 534,
+      "reserved": 314,
+      "unavailable": 25,
+      "upcoming": 317,
+      "expiring_30d": 819
+    }
+  },
+  "service_rounds": 50,
+  "service_trials": 5,
+  "service_best_ms": 222.892,
+  "service_budget_ms": 300.0,
+  "service_samples_ms": [
+    222.892,
+    224.946,
+    224.967,
+    240.531,
+    256.893
+  ],
+  "service_median_ms": 224.967,
+  "service_max_ms": 256.893,
+  "service_met_300ms": true,
+  "service_median_met_300ms": true
+}
